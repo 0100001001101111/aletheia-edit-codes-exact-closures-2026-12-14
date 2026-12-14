@@ -1,0 +1,22 @@
+name = "kit3_exact_closures"
+version = "0.1.0"
+defaultTargets = ["Spec", "Proofs", "Pilot8", "Pilot9", "Kit3TighterDeductions", "ProofAudit"]
+moreLeanArgs = ["-j1"]
+
+[[lean_lib]]
+name = "Spec"
+
+[[lean_lib]]
+name = "Proofs"
+
+[[lean_lib]]
+name = "Pilot8"
+
+[[lean_lib]]
+name = "Pilot9"
+
+[[lean_lib]]
+name = "Kit3TighterDeductions"
+
+[[lean_lib]]
+name = "ProofAudit"
